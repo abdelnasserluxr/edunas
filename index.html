@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edumeter egypt</title>
+    <!-- Bootstrap 5 RTL CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet" integrity="sha384-nU14brUcp6StFntEOOEBvcJm4huWjB0OcIeQ3fltAfSmuZFrkAif0T+UtNGlKKQv" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/MainStyle.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+   
+
+</head>
+<body>
+    <div class="preloader">
+        <div class="preloader-spinner">
+            <div class="spinner-border text-primary" role="status"></div>
+            <div class="preloader-text">جاري التحميل...</div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="sticky-navigation-bar">
+        <div class="container">
+          <div class="nav-container">
+            <div class="logo-side">
+              <span class="nav-btn open-side-menu">
+                <i class="fi fi-rr-menu-burger"></i>
+              </span>
+              <a href="index.html">
+                <img src="assets/images/01.png" class="logo" alt="اديوميتر مصر">
+              </a>
+            </div>
+  
+            <div class="navgation-list">
+              <div class="side-menu-logo">
+                <a href="index.html">
+                  <img src="assets/images/01.png" alt="اديوميتر مصر">
+                </a>
+              </div>
+  
+              <ul>
+                <li class="active">
+                  <a href="index.html">الرئيسية</a>
+                </li>
+                <li>
+                  <a href="competitions.html">المسابقات</a>
+                </li>
+                <li>
+                  <a href="courses.html">الدورات التدريبية</a>
+                </li>
+
+                <li>
+                  <a href="honor-board.html">لوحة الشرف</a>
+                </li>
+                <li>
+                  <a href="faq.html">الأسئلة الشائعة</a>
+                </li>
+                <li>
+                  <a href="about.html">من نحن؟</a>
+                </li>
+                <li>
+                  <a href="contact.html">إتصل بنا</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+  
+          <div class="user-side">
+            <div class="dropdown">
+              <button type="button" class="btn btn-primary dropdown-toggle btn-44 btn-icon" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fi fi-sr-user"></i>
+                <span> تسجيل الطلاب</span>
+              </button>
+  
+              <ul class="dropdown-menu dropdown-menu-start">
+                <li>
+                  <button type="button" class="dropdown-item icon-item" data-bs-toggle="modal" data-bs-target="#Login-Modal">
+                    <i class="fi fi-br-enter"></i>
+                    <span>تسجيل الدخول</span>
+                  </button>
+                </li>
+                <li>
+                  <a href="./registration.html" class="dropdown-item icon-item">
+                    <i class="fi fi-br-user-pen"></i>
+                    <span>انشاء حساب جديد</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+  
+        <span class="nav-backdrop"></span>
+      </nav>
+      <div class="nav-clear"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-5">
+        <div class="container">
+            <div class="row align-items-center min-vh-75">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <div class="hero-badge mb-3">
+                            <span class="badge bg-pink text-white px-3 py-2">
+                                <i class="fas fa-star me-1"></i>
+                                تعلم ممتع للأطفال
+                            </span>
+                        </div>
+                        <h1 class="hero-title display-3 fw-bold mb-4">
+                            <span class="text-white">مرحباً</span> 
+                            <span class="text-white">يا</span> 
+                            <span class="text-white">صديقي</span>
+                            <br>
+                            <span class="text-white">في عالم</span> 
+                            <span class="text-white">إيدوميتر</span>
+                        </h1>
+                        <p class="hero-subtitle lead mb-4">
+                            🎮 مكان رائع للتعلم واللعب معاً! 🎨
+                            <br>
+                            اكتشف عجائب العلم من خلال مغامرات تفاعلية ممتعة
+                        </p>
+                        
+                        <!-- بديل المسابقات: ميزات جذابة -->
+                        <div class="hero-features mb-4">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <div class="feature-item">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-medal text-warning"></i>
+                                        </div>
+                                        <div class="feature-text">
+                                            <h6 class="mb-0 text-white">مسابقات تعليمية</h6>
+                                            <p class="mb-0 small text-light">تحديات شيقة وجوائز قيمة</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="feature-item">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-graduation-cap text-primary"></i>
+                                        </div>
+                                        <div class="feature-text">
+                                            <h6 class="mb-0 text-white">دورات تدريبية</h6>
+                                            <p class="mb-0 small text-light">تعلم بأسلوب ممتع وتفاعلي</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="feature-item">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-trophy text-success"></i>
+                                        </div>
+                                        <div class="feature-text">
+                                            <h6 class="mb-0 text-white">لوحة الشرف</h6>
+                                            <p class="mb-0 small text-light">تكريم المتميزين من الطلاب</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="feature-item">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-gamepad text-danger"></i>
+                                        </div>
+                                        <div class="feature-text">
+                                            <h6 class="mb-0 text-white">تعلم عن طريق اللعب</h6>
+                                            <p class="mb-0 small text-light">ألعاب تعليمية ممتعة</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-buttons">
+                            <a href="#courses" class="btn btn-primary btn-lg me-3 mb-2 shadow-lg">
+                                <i class="fas fa-play me-2"></i>
+                                🚀 ابدأ المغامرة
+                            </a>
+                            <a href="#about" class="btn btn-outline-pink btn-lg mb-2">
+                                <i class="fas fa-info-circle me-2"></i>
+                                🎯 تعرف علينا
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-md-block">
+                    <div class="hero-image text-center">
+                        <div class="hero-illustration">
+                            <div class="main-character">
+                                <img src="assets/images/boy6.png" alt="Boy Student" class="hero-boy-image">
+                            </div>
+                            <div class="floating-elements">
+                                <div class="floating-icon floating-icon-1">
+                                    <i class="fas fa-book text-primary"></i>
+                                </div>
+                                <div class="floating-icon floating-icon-2">
+                                    <i class="fas fa-lightbulb text-warning"></i>
+                                </div>
+                                <div class="floating-icon floating-icon-3">
+                                    <i class="fas fa-star text-success"></i>
+                                </div>
+                                <div class="floating-icon floating-icon-4">
+                                    <i class="fas fa-heart text-pink"></i>
+                                </div>
+                                <div class="floating-icon floating-icon-5">
+                                    <i class="fas fa-palette text-purple"></i>
+                                </div>
+                                <div class="floating-icon floating-icon-6">
+                                    <i class="fas fa-gamepad text-cyan"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competitions Section -->
+    <section class="competitions-section competition-cards py-5" id="competitions">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between mb-4">
+                <h2 class="h3 mb-0"> مسابقات إديوميتر مصر</h2>
+                <a href="competitions.html" class="btn btn-outline-primary btn-sm">عرض الكل</a>
+            </div>
+            <div class="row g-3 g-md-4">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card text-center h-100 p-3">
+                        <img src="assets/images/logo-arabic-competition.png" class="mx-auto mb-3" alt="مسابقة اللغة العربية">
+                        <h5 class="mb-2">مسابقة اللغة العربية</h5>
+                        <p class="text-muted small mb-3">بلاغة، نحو، وإملاء بتحديات ممتعة</p>
+                        <a href="competitions.html" class="btn btn-primary btn-sm">اشترك الآن</a>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card text-center h-100 p-3">
+                        <img src="assets/images/logo-english-competition.png" class="mx-auto mb-3" alt="مسابقة اللغة الإنجليزية">
+                        <h5 class="mb-2">مسابقة اللغة الإنجليزية</h5>
+                        <p class="text-muted small mb-3">مفردات وقواعد وفهم المقروء</p>
+                        <a href="competitions.html" class="btn btn-primary btn-sm">اشترك الآن</a>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card text-center h-100 p-3">
+                        <img src="assets/images/logo-math-competition.png" class="mx-auto mb-3" alt="مسابقة الرياضيات">
+                        <h5 class="mb-2">مسابقة الرياضيات</h5>
+                        <p class="text-muted small mb-3">ألغاز منطقية وتحديات حسابية</p>
+                        <a href="competitions.html" class="btn btn-primary btn-sm">اشترك الآن</a>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card text-center h-100 p-3">
+                        <img src="assets/images/logo-sciences-competition.png" class="mx-auto mb-3" alt="مسابقة العلوم">
+                        <h5 class="mb-2">مسابقة العلوم</h5>
+                        <p class="text-muted small mb-3">تجارب واكتشافات علمية شيّقة</p>
+                        <a href="competitions.html" class="btn btn-primary btn-sm">اشترك الآن</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--courses section-->
+    <section class="courses-section py-5" id="courses">
+        <div class="container position-relative">
+            <!-- الأيقونات العائمة -->
+            <div class="floating-icons">
+                <div class="floating-icon floating-icon-1">
+                    <i class="fas fa-book text-primary"></i>
+                </div>
+                <div class="floating-icon floating-icon-2">
+                    <i class="fas fa-lightbulb text-warning"></i>
+                </div>
+                <div class="floating-icon floating-icon-3">
+                    <i class="fas fa-graduation-cap text-success"></i>
+                </div>
+                <div class="floating-icon floating-icon-4">
+                    <i class="fas fa-star text-pink"></i>
+                </div>
+            </div>
+    
+            <div class="section-header d-flex justify-content-between align-items-center mb-4">
+                <h2 class="h3 mb-0 position-relative">الدورات التدريبية</h2>
+                <a href="courses.html" class="btn btn-primary btn-sm">
+                    <i class="fas fa-arrow-left me-2"></i>عرض الكل
+                </a>
+            </div>
+    
+            <div class="owl-carousel courses-slider owl-theme">
+                <!-- دورة 1 -->
+                <div class="item wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="course-card h-100 d-flex flex-column">
+                        <div class="course-img-container">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80" 
+                                 class="course-img" alt="دورة تعليمية">
+                        </div>
+                        <div class="card-body d-flex flex-column flex-grow-1">
+                            <span class="course-category badge bg-primary">اللغة العربية</span>
+                            <h5 class="course-title">أساسيات النحو والصرف</h5>
+                            <div class="course-info d-flex justify-content-between my-2">
+                                <span><i class="fas fa-clock me-1"></i> 20 ساعة</span>
+                                <span><i class="fas fa-user-graduate me-1"></i> مبتدئ</span>
+                            </div>
+                            <p class="course-description flex-grow-1">
+                                دورة شاملة لتعلم أساسيات النحو والصرف بطريقة تفاعلية ممتعة، مع تمارين وتطبيقات عملية.
+                            </p>
+                            <a href="#" class="course-btn btn btn-primary w-100 mt-auto">اشترك الآن</a>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- دورة 2 -->
+                <div class="item wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="course-card h-100 d-flex flex-column">
+                        <div class="course-img-container">
+                            <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80" 
+                                 class="course-img" alt="دورة تعليمية">
+                        </div>
+                        <div class="card-body d-flex flex-column flex-grow-1">
+                            <span class="course-category badge bg-warning text-dark">الرياضيات</span>
+                            <h5 class="course-title">حل المشكلات الرياضية</h5>
+                            <div class="course-info d-flex justify-content-between my-2">
+                                <span><i class="fas fa-clock me-1"></i> 30 ساعة</span>
+                                <span><i class="fas fa-user-graduate me-1"></i> متوسط</span>
+                            </div>
+                            <p class="course-description flex-grow-1">
+                                طور مهاراتك في حل المشكلات الرياضية باستخدام استراتيجيات مبتكرة وأساليب تفكير إبداعية.
+                            </p>
+                            <a href="#" class="course-btn btn btn-primary w-100 mt-auto">اشترك الآن</a>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- دورة 3 -->
+                <div class="item wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="course-card h-100 d-flex flex-column">
+                        <div class="course-img-container">
+                            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80" 
+                                 class="course-img" alt="دورة تعليمية">
+                        </div>
+                        <div class="card-body d-flex flex-column flex-grow-1">
+                            <span class="course-category badge bg-info">اللغة الإنجليزية</span>
+                            <h5 class="course-title">الإنجليزية للمحادثة</h5>
+                            <div class="course-info d-flex justify-content-between my-2">
+                                <span><i class="fas fa-clock me-1"></i> 25 ساعة</span>
+                                <span><i class="fas fa-user-graduate me-1"></i> جميع المستويات</span>
+                            </div>
+                            <p class="course-description flex-grow-1">
+                                تعلم التحدث باللغة الإنجليزية بطلاقة مع ناطقين أصليين من خلال جلسات تفاعلية وممارسة عملية.
+                            </p>
+                            <a href="#" class="course-btn btn btn-primary w-100 mt-auto">اشترك الآن</a>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- دورة 4 -->
+                <div class="item wow fadeInUp" data-wow-delay="0.4s">
+                    <div class="course-card h-100 d-flex flex-column">
+                        <div class="course-img-container">
+                            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80" 
+                                 class="course-img" alt="دورة تعليمية">
+                        </div>
+                        <div class="card-body d-flex flex-column flex-grow-1">
+                            <span class="course-category badge bg-success">العلوم</span>
+                            <h5 class="course-title">تجارب علمية ممتعة</h5>
+                            <div class="course-info d-flex justify-content-between my-2">
+                                <span><i class="fas fa-clock me-1"></i> 18 ساعة</span>
+                                <span><i class="fas fa-user-graduate me-1"></i> مبتدئ</span>
+                            </div>
+                            <p class="course-description flex-grow-1">
+                                اكتشف عجائب العلوم من خلال تجارب تفاعلية ممتعة وآمنة يمكنك تنفيذها في المنزل.
+                            </p>
+                            <a href="#" class="course-btn btn btn-primary w-100 mt-auto">اشترك الآن</a>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- دورة 5 -->
+                <div class="item wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="course-card h-100 d-flex flex-column">
+                        <div class="course-img-container">
+                            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80" 
+                                 class="course-img" alt="دورة تعليمية">
+                        </div>
+                        <div class="card-body d-flex flex-column flex-grow-1">
+                            <span class="course-category badge bg-purple text-white">البرمجة</span>
+                            <h5 class="course-title">أساسيات البرمجة للأطفال</h5>
+                            <div class="course-info d-flex justify-content-between my-2">
+                                <span><i class="fas fa-clock me-1"></i> 35 ساعة</span>
+                                <span><i class="fas fa-user-graduate me-1"></i> مبتدئ</span>
+                            </div>
+                            <p class="course-description flex-grow-1">
+                                مقدمة ممتعة لعالم البرمجة باستخدام سكراتش، مع مشاريع عملية وتحديات إبداعية.
+                            </p>
+                            <a href="#" class="course-btn btn btn-primary w-100 mt-auto">اشترك الآن</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--courses section-->
+
+    <!-- Training Section -->
+    <section class="training-section py-5" id="training">
+        <div class="container-fluid position-relative">
+            <!-- الأيقونات العائمة -->
+            <div class="floating-icons">
+                <div class="floating-icon floating-icon-1">
+                    <i class="fas fa-graduation-cap text-primary"></i>
+                </div>
+                <div class="floating-icon floating-icon-2">
+                    <i class="fas fa-chalkboard-teacher text-warning"></i>
+                </div>
+                <div class="floating-icon floating-icon-3">
+                    <i class="fas fa-certificate text-success"></i>
+                </div>
+                <div class="floating-icon floating-icon-4">
+                    <i class="fas fa-trophy text-pink"></i>
+                </div>
+                <div class="floating-icon floating-icon-5">
+                    <i class="fas fa-lightbulb text-info"></i>
+                </div>
+                <div class="floating-icon floating-icon-6">
+                    <i class="fas fa-book-open text-purple"></i>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <div class="section-header d-flex justify-content-between align-items-center mb-4">
+                        <h2 class="h3 mb-0 position-relative">إعداد مدربين</h2>
+                        <a href="training.html" class="btn btn-primary btn-sm">
+                            <i class="fas fa-arrow-left me-2"></i>عرض الكل
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <div class="training-card wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="row g-0">
+                            <div class="col-lg-6">
+                                <div class="training-img-container">
+                                    <div class="training-badge">
+                                        <span class="badge bg-primary">متقدم</span>
+                                    </div>
+                                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80" 
+                                         class="training-img" alt="دورة تدريبية">
+                                    <div class="training-overlay">
+                                        <div class="training-stats">
+                                            <div class="stat-item">
+                                                <i class="fas fa-clock"></i>
+                                                <span>40 ساعة</span>
+                                            </div>
+                                            <div class="stat-item">
+                                                <i class="fas fa-users"></i>
+                                                <span>25 طالب</span>
+                                            </div>
+                                            <div class="stat-item">
+                                                <i class="fas fa-star"></i>
+                                                <span>4.8</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="card-body d-flex flex-column flex-grow-1">
+                                    <div class="training-category mb-2">
+                                        <span class="badge bg-gradient-primary">تطوير المهارات</span>
+                                    </div>
+                                    <h5 class="training-title">دورة تطوير المهارات التعليمية</h5>
+                                    <div class="training-info d-flex justify-content-between my-3">
+                                        <span class="info-item">
+                                            <i class="fas fa-graduation-cap me-1"></i>
+                                            <span>مستوى متقدم</span>
+                                        </span>
+                                        <span class="info-item">
+                                            <i class="fas fa-certificate me-1"></i>
+                                            <span>شهادة معتمدة</span>
+                                        </span>
+                                    </div>
+                                    <p class="training-description flex-grow-1">
+                                        برنامج شامل لتطوير قدراتك التعليمية مع أساليب التدريس الحديثة والتقنيات التفاعلية.
+                                    </p>
+                                    <div class="training-features mb-3">
+                                        <div class="feature-tags">
+                                            <span class="tag">أساليب حديثة</span>
+                                            <span class="tag">تقنيات تفاعلية</span>
+                                            <span class="tag">إدارة الفصول</span>
+                                        </div>
+                                    </div>
+                                    <div class="training-actions">
+                                        <a href="#" class="training-btn btn btn-primary w-100">
+                                            <i class="fas fa-play me-2"></i>
+                                            ابدأ التدريب
+                                        </a>
+                                        <div class="training-meta mt-2">
+                                            <small class="text-muted">
+                                                <i class="fas fa-calendar me-1"></i>
+                                                يبدأ في 15 يناير 2024
+                                            </small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heroes Section -->
+    <section class="heroes-section py-5" id="heroes">
+        <div class="container-fluid position-relative">
+            <!-- الأيقونات العائمة -->
+            <div class="floating-icons">
+                <div class="floating-icon floating-icon-1">
+                    <i class="fas fa-crown text-warning"></i>
+                </div>
+                <div class="floating-icon floating-icon-2">
+                    <i class="fas fa-trophy text-success"></i>
+                </div>
+                <div class="floating-icon floating-icon-3">
+                    <i class="fas fa-medal text-primary"></i>
+                </div>
+                <div class="floating-icon floating-icon-4">
+                    <i class="fas fa-star text-pink"></i>
+                </div>
+                <div class="floating-icon floating-icon-5">
+                    <i class="fas fa-fire text-danger"></i>
+                </div>
+                <div class="floating-icon floating-icon-6">
+                    <i class="fas fa-gem text-purple"></i>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <div class="section-header text-center mb-5">
+                        <h2 class="h2 mb-3 position-relative">
+                            <span class="hero-title-sparkle">✨</span>
+                            أبطال المسابقات التعليمية
+                            <span class="hero-title-sparkle">✨</span>
+                        </h2>
+                        <p class="lead text-white fw-bold">تعرف على أبطالنا الصغار الذين أبهروا العالم بإنجازاتهم المذهلة</p>
+                        <div class="hero-subtitle-decoration">
+                            <span class="decoration-star">⭐</span>
+                            <span class="decoration-star">🌟</span>
+                            <span class="decoration-star">⭐</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="owl-carousel heroes-slider owl-theme">
+                <!-- Hero 1 -->
+                <div class="item">
+                    <div class="hero-card wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="hero-image-container">
+                            <img src="assets/images/child-1.jpg" 
+                                 class="hero-image" alt="بطل اللغة العربية">
+                            <div class="hero-sparkles">
+                                <div class="sparkle sparkle-1">✨</div>
+                                <div class="sparkle sparkle-2">⭐</div>
+                                <div class="sparkle sparkle-3">🌟</div>
+                            </div>
+                        </div>
+                        <div class="hero-content">
+                            <div class="hero-category">
+                                <span class="badge bg-primary">اللغة العربية</span>
+                            </div>
+                            <h4 class="hero-name">أحمد محمد</h4>
+                            <p class="hero-achievement">حصل على المركز الأول في مسابقة البلاغة والنحو</p>
+                            <div class="hero-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2024</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>98%</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>500+ منافس</span>
+                                </div>
+                            </div>
+                            <div class="hero-quote">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"التعلم ليس مجرد حفظ، بل فهم وإبداع"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero 2 -->
+                <div class="item">
+                    <div class="hero-card wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="hero-image-container">
+                            <img src="assets/images/child-2.jpg" 
+                                 class="hero-image" alt="بطلة الرياضيات">
+                            <div class="hero-sparkles">
+                                <div class="sparkle sparkle-1">✨</div>
+                                <div class="sparkle sparkle-2">⭐</div>
+                                <div class="sparkle sparkle-3">🌟</div>
+                            </div>
+                        </div>
+                        <div class="hero-content">
+                            <div class="hero-category">
+                                <span class="badge bg-success">الرياضيات</span>
+                            </div>
+                            <h4 class="hero-name">فاطمة علي</h4>
+                            <p class="hero-achievement">حلت 50 مسألة رياضية معقدة في أقل من ساعة</p>
+                            <div class="hero-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2024</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>100%</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>300+ منافس</span>
+                                </div>
+                            </div>
+                            <div class="hero-quote">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"الأرقام تتحدث لغة خاصة، وأنا أفهمها تماماً"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero 3 -->
+                <div class="item">
+                    <div class="hero-card wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="hero-image-container">
+                            <img src="assets/images/child-3.png" 
+                                 class="hero-image" alt="بطل العلوم">
+                            <div class="hero-sparkles">
+                                <div class="sparkle sparkle-1">✨</div>
+                                <div class="sparkle sparkle-2">⭐</div>
+                                <div class="sparkle sparkle-3">🌟</div>
+                            </div>
+                        </div>
+                        <div class="hero-content">
+                            <div class="hero-category">
+                                <span class="badge bg-warning text-dark">العلوم</span>
+                            </div>
+                            <h4 class="hero-name">عمر خالد</h4>
+                            <p class="hero-achievement">اخترع جهاز لتنقية المياه باستخدام الطاقة الشمسية</p>
+                            <div class="hero-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2024</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>95%</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>200+ منافس</span>
+                                </div>
+                            </div>
+                            <div class="hero-quote">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"العلم هو مفتاح المستقبل، والاختراع هو طريق التقدم"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero 4 -->
+                <div class="item">
+                    <div class="hero-card wow fadeInUp" data-wow-delay="0.4s">
+                        <div class="hero-image-container">
+                            <img src="assets/images/child-4.png" 
+                                 class="hero-image" alt="بطلة اللغة الإنجليزية">
+                            <div class="hero-sparkles">
+                                <div class="sparkle sparkle-1">✨</div>
+                                <div class="sparkle sparkle-2">⭐</div>
+                                <div class="sparkle sparkle-3">🌟</div>
+                            </div>
+                        </div>
+                        <div class="hero-content">
+                            <div class="hero-category">
+                                <span class="badge bg-info">اللغة الإنجليزية</span>
+                            </div>
+                            <h4 class="hero-name">سارة أحمد</h4>
+                            <p class="hero-achievement">ترجمت قصة كاملة من العربية للإنجليزية في 30 دقيقة</p>
+                            <div class="hero-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2024</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>97%</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>400+ منافس</span>
+                                </div>
+                            </div>
+                            <div class="hero-quote">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"اللغات هي جسور تربط بين الثقافات والحضارات"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero 5 -->
+                <div class="item">
+                    <div class="hero-card wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="hero-image-container">
+                            <img src="assets/images/boy1.png" 
+                                 class="hero-image" alt="بطل البرمجة">
+                            <div class="hero-sparkles">
+                                <div class="sparkle sparkle-1">✨</div>
+                                <div class="sparkle sparkle-2">⭐</div>
+                                <div class="sparkle sparkle-3">🌟</div>
+                            </div>
+                        </div>
+                        <div class="hero-content">
+                            <div class="hero-category">
+                                <span class="badge bg-purple text-white">البرمجة</span>
+                            </div>
+                            <h4 class="hero-name">يوسف محمود</h4>
+                            <p class="hero-achievement">طور تطبيق تعليمي تفاعلي للأطفال الصغار</p>
+                            <div class="hero-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2024</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>99%</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>150+ منافس</span>
+                                </div>
+                            </div>
+                            <div class="hero-quote">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"التكنولوجيا هي لغة العصر، والبرمجة هي قلم المستقبل"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero 6 -->
+                <div class="item">
+                    <div class="hero-card wow fadeInUp" data-wow-delay="0.6s">
+                        <div class="hero-image-container">
+                            <img src="assets/images/boy2.png" 
+                                 class="hero-image" alt="بطلة الفنون">
+                            <div class="hero-sparkles">
+                                <div class="sparkle sparkle-1">✨</div>
+                                <div class="sparkle sparkle-2">⭐</div>
+                                <div class="sparkle sparkle-3">🌟</div>
+                            </div>
+                        </div>
+                        <div class="hero-content">
+                            <div class="hero-category">
+                                <span class="badge bg-pink">الفنون والإبداع</span>
+                            </div>
+                            <h4 class="hero-name">نور الدين</h4>
+                            <p class="hero-achievement">رسمت لوحة فنية تجسد تاريخ مصر القديمة</p>
+                            <div class="hero-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2024</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>96%</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>250+ منافس</span>
+                                </div>
+                            </div>
+                            <div class="hero-quote">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"الفن هو لغة الروح، والألوان هي كلمات الإبداع"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <div class="heroes-cta">
+                        <h3 class="mb-3">
+                            <span class="cta-sparkle">🚀</span>
+                            هل تريد أن تكون البطل التالي؟
+                            <span class="cta-sparkle">🚀</span>
+                        </h3>
+                        <p class="mb-4">انضم إلى مسابقاتنا التعليمية وابدأ رحلة الإنجاز المذهلة</p>
+                        <div class="cta-buttons">
+                            <a href="competitions.html" class="btn btn-primary btn-lg me-3 cta-btn">
+                                <i class="fas fa-trophy me-2"></i>
+                                اشترك في المسابقات
+                            </a>
+                            <a href="honor-board.html" class="btn btn-outline-primary btn-lg cta-btn">
+                                <i class="fas fa-medal me-2"></i>
+                                شاهد لوحة الشرف
+                            </a>
+                        </div>
+                        <div class="cta-decoration">
+                            <span class="cta-star">⭐</span>
+                            <span class="cta-star">🌟</span>
+                            <span class="cta-star">⭐</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Frequently Asked Questions Section -->
+    <section class="faq-section py-5" id="faq">
+        <div class="floating-icons">
+            <div class="floating-icon floating-icon-1">
+                <i class="fas fa-question-circle text-primary"></i>
+            </div>
+            <div class="floating-icon floating-icon-2">
+                <i class="fas fa-lightbulb text-warning"></i>
+            </div>
+            <div class="floating-icon floating-icon-3">
+                <i class="fas fa-book text-success"></i>
+            </div>
+            <div class="floating-icon floating-icon-4">
+                <i class="fas fa-star text-pink"></i>
+            </div>
+        </div>
+        
+        <div class="container">
+            <div class="faq-header text-center mb-5">
+                <h2 class="display-4 fw-bold mb-3">الأسئلة الشائعة</h2>
+                <p class="lead">هنا ستجد إجابات للأسئلة الأكثر شيوعاً التي يطرحها أولياء الأمور والطلاب</p>
+                <div class="divider mx-auto my-4" style="width: 80px; height: 4px; background: linear-gradient(to right, #4285F4, #34A853); border-radius: 2px;"></div>
+            </div>
+            
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-1 order-2">
+                    <div class="faq-container">
+                        <div class="faq-item active">
+                            <div class="faq-question">
+                                كيف يمكن لطفلي المشاركة في المسابقات؟
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                يمكن لطفلك المشاركة في المسابقات عن طريق تسجيل حساب على منصتنا، ثم اختيار المسابقة المناسبة لسنه ومستواه الدراسي. بعد ذلك، يمكنه الدخول إلى المسابقة في الموعد المحدد والإجابة على الأسئلة.
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                ما هي تكلفة المشاركة في المسابقات؟
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                تختلف التكلفة حسب نوع المسابقة ومدتها. لدينا مسابقات مجانية وأخرى بمقابل مادي رمزي. يمكنك الاطلاع على تفاصيل كل مسابقة في صفحة المسابقات.
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                كيف يمكنني متابعة أداء طفلي؟
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                بعد انتهاء المسابقة، ستتوفر تقارير مفصلة عن أداء طفلك في لوحة التحكم الخاصة بحسابك. يمكنك رؤية النتائج والإجابات الصحيحة والخاطئة ونقاط القوة والضعف.
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                هل المسابقات مناسبة لجميع الأعمار؟
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                نعم، لدينا مسابقات مصممة خصيصاً لمختلف الفئات العمرية من المرحلة الابتدائية حتى الثانوية. كل مسابقة تحدد الفئة العمرية المستهدفة.
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                ما هي الجوائز التي يمكن الفوز بها؟
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                الجوائز متنوعة وتشمل: شهادات تقدير، جوائز نقدية، منح دراسية، أجهزة لوحية، كتب تعليمية، ودورات تدريبية مجانية. يمكنك الاطلاع على تفاصيل الجوائز في صفحة كل مسابقة.
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                هل يمكن للطلاب من خارج مصر المشاركة؟
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                نعم، يمكن للطلاب من جميع الدول العربية المشاركة في مسابقاتنا. معظم مسابقاتنا متاحة للطلاب في جميع أنحاء العالم العربي.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 order-lg-2 order-1 mb-4 mb-lg-0">
+                    <div class="faq-image text-center">
+                        <img src="assets/images/boy-ask.png" 
+                              alt="أسئلة شائعة">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-cta text-center mt-5">
+                <p class="mb-4 fs-5">لا تزال لديك أسئلة؟ فريق الدعم لدينا مستعد لمساعدتك!</p>
+                <a href="contact.html" class="btn btn-primary btn-lg px-5 py-3">
+                    <i class="fas fa-headset me-2"></i>
+                    تواصل معنا الآن
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-floating-icons">
+            <div class="footer-floating-icon footer-floating-icon-1">
+                <i class="fas fa-book"></i>
+            </div>
+            <div class="footer-floating-icon footer-floating-icon-2">
+                <i class="fas fa-lightbulb"></i>
+            </div>
+            <div class="footer-floating-icon footer-floating-icon-3">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="footer-floating-icon footer-floating-icon-4">
+                <i class="fas fa-star"></i>
+            </div>
+        </div>
+        
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 footer-col">
+                    <img src="assets/images/01w.png" alt="إيدوميتر مصر" class="footer-logo">
+                    <p class="footer-description">
+                        منصة إيدوميتر مصر التعليمية تهدف إلى تقديم تجربة تعليمية تفاعلية ممتعة للأطفال من خلال المسابقات التعليمية، الدورات التدريبية، والأنشطة الإبداعية التي تحفز التفكير النقدي والإبداع.
+                    </p>
+                    
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني">
+                        <button>اشترك</button>
+                    </div>
+                    
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 footer-col">
+                    <h4 class="footer-title">روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">الرئيسية <i class="fas fa-arrow-left"></i></a></li>
+                        <li><a href="about.html">من نحن <i class="fas fa-arrow-left"></i></a></li>
+                        <li><a href="competitions.html">المسابقات <i class="fas fa-arrow-left"></i></a></li>
+                        <li><a href="courses.html">الدورات <i class="fas fa-arrow-left"></i></a></li>
+                        <li><a href="awards.html">الجوائز <i class="fas fa-arrow-left"></i></a></li>
+                        <li><a href="honor-board.html">لوحة الشرف <i class="fas fa-arrow-left"></i></a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 footer-col">
+                    <h4 class="footer-title">الدورات التدريبية</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">اللغة العربية <i class="fas fa-arrow-left"></i></a></li>
+                        <li><a href="#">اللغة الإنجليزية <i class="fas fa-arrow-left"></i></a></li>
+                        <li><a href="#">الرياضيات <i class="fas fa-arrow-left"></i></a></li>
+                        <li><a href="#">العلوم <i class="fas fa-arrow-left"></i></a></li>
+                        <li><a href="#">البرمجة <i class="fas fa-arrow-left"></i></a></li>
+                        <li><a href="#">الفنون والإبداع <i class="fas fa-arrow-left"></i></a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 footer-col">
+                    <h4 class="footer-title">اتصل بنا</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="text">
+                                <strong>العنوان:</strong>
+                                <span> عامر، الدقي، قسم الدقي، محافظة الجيزة 12311</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <div class="text">
+                                <strong>الهاتف:</strong>
+                                <span>+20 103 383 2876</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div class="text">
+                                <strong>البريد الإلكتروني:</strong>
+                                <span>info@edumeteregypt.com</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <div class="text">
+                                <strong>ساعات العمل:</strong>
+                                <span>الأحد - الخميس: 9 صباحًا - 5 مساءً</span>
+                            </div>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        &copy; 2024 إيدوميتر مصر. جميع الحقوق محفوظة. 
+                        | <a href="#">سياسة الخصوصية</a> 
+                        | <a href="#">شروط الاستخدام</a>
+                        | <a href="#">خريطة الموقع</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="chatbot-container">
+        <div class="chatbot-button">
+            <i class="fas fa-robot"></i>
+        </div>
+        
+        <div class="chatbot-window">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <i class="fas fa-robot"></i>
+                    <h3>مساعد إيدوميتر</h3>
+                </div>
+                <button class="close-chatbot">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-body" id="chat-messages">
+                <!-- الرسائل ستضاف هنا ديناميكياً -->
+                <div class="message bot-message">
+                    <strong>مرحباً! 👋</strong><br>
+                    أنا مساعد إيدوميتر الذكي. كيف يمكنني مساعدتك اليوم؟
+                </div>
+                
+                <div class="quick-replies">
+                    <button class="quick-reply" data-reply="كيف أشارك في المسابقات؟">كيف أشارك في المسابقات؟</button>
+                    <button class="quick-reply" data-reply="ما هي الدورات المتاحة؟">ما هي الدورات المتاحة؟</button>
+                    <button class="quick-reply" data-reply="كيف أتابع نتائج المسابقات؟">كيف أتابع نتائج المسابقات؟</button>
+                    <button class="quick-reply" data-reply="أحتاج مساعدة في حل مسألة رياضية">مساعدة في مسألة رياضية</button>
+                </div>
+                
+                <div class="typing-indicator" id="typing-indicator">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span>يكتب...</span>
+                </div>
+            </div>
+            
+            <div class="chatbot-footer">
+                <input type="text" class="chatbot-input" id="chat-input" placeholder="اكتب رسالتك هنا...">
+                <button class="send-button" id="send-button">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- Bootstrap 5 JavaScript Bundle with Popper -->
+       <!--Scripts-->
+    <script src="assets/js/jquery-3.4.1.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/StickyNavigation.js"></script>
+    <script src="assets/js/showPassword.js"></script>
+    <script src="assets/js/owlCarousel.min.js"></script>
+    <script src="assets/js/owlCarouselOptions.js"></script>
+    <script src="assets/js/animation.min.js"></script>
+    <script src="assets/js/chatBot.js"></script>
+    <script>
+        // Initialize WOW.js only on larger screens
+            if (window.screen.width >= 1024 && window.screen.height >= 768) {
+        new WOW().init();
+        }
+
+        // Preloader
+        $(window).on('load', function() {
+        setTimeout(function() {
+            $('.preloader').fadeOut('slow');
+        }, 800);
+        });
+
+        // Smooth scrolling for anchor links
+        $('a[href*="#"]').on('click', function(e) {
+        e.preventDefault();
+        
+        // Close mobile menu if open
+        $('.navgation-list').removeClass('active');
+        $('body').removeClass('menu-open');
+        
+        $('html, body').animate({
+            scrollTop: $($(this).attr('href')).offset().top - 70
+        }, 500);
+        });
+
+        // Initialize Owl Carousels
+        $(document).ready(function() {
+        // This is already handled in owlCarouselOptions.js
+        });
+
+        // Card animation improvements
+        document.addEventListener('DOMContentLoaded', function() {
+        // Fix for card animations on mobile
+        if ('IntersectionObserver' in window) {
+            var compCards = document.querySelectorAll('.competitions-section .card');
+            var compObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                compObserver.unobserve(entry.target);
+                }
+            });
+            }, { threshold: 0.1 });
+            
+            compCards.forEach(function(card) {
+            compObserver.observe(card);
+            });
+        } else {
+            // Fallback for browsers without IntersectionObserver
+            $('.competitions-section .card').addClass('is-visible');
+        }
+        
+        // Add ripple effect to all buttons
+        $('.btn').on('click', function(e) {
+            var ripple = document.createElement('div');
+            ripple.classList.add('ripple');
+            ripple.style.left = e.offsetX + 'px';
+            ripple.style.top = e.offsetY + 'px';
+            this.appendChild(ripple);
+            
+            setTimeout(function() {
+            ripple.remove();
+            }, 600);
+        });
+        });
+
+        // Toggle mobile menu
+        $('.open-side-menu').on('click', function() {
+        $('.navgation-list').toggleClass('active');
+        $('body').toggleClass('menu-open');
+        });
+
+        // Close mobile menu when clicking outside
+        $(document).on('click', function(e) {
+        if (!$(e.target).closest('.navgation-list').length && 
+            !$(e.target).closest('.open-side-menu').length && 
+            $('.navgation-list').hasClass('active')) {
+            $('.navgation-list').removeClass('active');
+            $('body').removeClass('menu-open');
+        }
+        });
+
+        // Form validation
+        $('form').on('submit', function(e) {
+        var valid = true;
+        
+        $(this).find('[required]').each(function() {
+            if (!$(this).val()) {
+            valid = false;
+            $(this).addClass('is-invalid');
+            } else {
+            $(this).removeClass('is-invalid');
+            }
+        });
+        
+        if (!valid) {
+            e.preventDefault();
+            return false;
+        }
+    });
+        </script>
+
+<script>
+    // FAQ Accordion Functionality
+    document.addEventListener('DOMContentLoaded', function() {
+        const faqItems = document.querySelectorAll('.faq-item');
+        
+        // Add click event to each question
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            
+            if (question) {
+                question.addEventListener('click', function() {
+                    // Toggle active class on clicked item
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all items
+                    faqItems.forEach(el => {
+                        el.classList.remove('active');
+                    });
+                    
+                    // If this item was not active, open it
+                    if (!isActive) {
+                        item.classList.add('active');
+                    }
+                });
+            }
+        });
+        
+        // Open first item by default
+        if (faqItems.length > 0) {
+            faqItems[0].classList.add('active');
+        }
+    });
+
+    document.querySelectorAll('.app-badge').forEach(badge => {
+            badge.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+            });
+            
+            badge.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+</script>
+</body>
+</html>
